@@ -1,0 +1,6 @@
+GSM3211355	Cholesteatoma
+GSM3211356	Normal
+GSM3211357	Cholesteatoma
+GSM3211358	Normal
+GSM3211359	Cholesteatoma
+GSM3211360	Normal
